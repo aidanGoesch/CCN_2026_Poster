@@ -53,9 +53,9 @@ h1 {
 /* ── Authors ── */
 
 .authors {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.5rem 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem 2rem;
   padding: 0 0 2rem;
 }
 
@@ -152,7 +152,6 @@ footer {
 
 @media (max-width: 540px) {
   .authors {
-    flex-direction: column;
-    gap: 1.25rem;
+    grid-template-columns: 1fr;
   }
 }

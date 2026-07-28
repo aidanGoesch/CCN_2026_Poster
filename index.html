@@ -38,34 +38,51 @@
   </footer>
 
   <script>
-    // Edit authors here — or keep in sync with authors.json if using a server
+    // Author data — keep this in sync with authors.json
     const authors = [
       {
-        name: "Aidan Goeschel",
-        affiliation: "University of California, Irvine",
-        email: "agoesche@uci.edu",
-        website: "",
-        twitter: "",
-        github: ""
+        "name": "Aidan Goeschel",
+        "affiliation": "Department of Computer Science, University of California, Irvine",
+        "email": "agoesche@uci.edu",
+        "website": "",
+        "twitter": "",
+        "github": "https://github.com/aidangoesch"
       },
       {
-        name: "Author Two",
-        affiliation: "University Name",
-        email: "author2@example.com",
-        website: "",
-        twitter: "",
-        github: ""
+        "name": "Rohin Palsule",
+        "affiliation": "Department of Cognitive Sciences, University of California, Irvine",
+        "email": "rapalsul@uci.edu",
+        "website": "",
+        "twitter": "",
+        "github": "https://github.com/rohinPalsule"
       },
       {
-        name: "Author Three",
-        affiliation: "University Name",
-        email: "author3@example.com",
-        website: "",
-        twitter: "",
-        github: ""
+        "name": "Janice Chen",
+        "affiliation": "Department of Psychological & Brain Sciences, Johns Hopkins University",
+        "email": "janice@jhu.edu",
+        "website": "",
+        "twitter": "",
+        "github": ""
+      },
+      {
+        "name": "Aaron Bornstein",
+        "affiliation": "Department of Cognitive Sciences, University of California, Irvine",
+        "email": "bornstea@uci.edu",
+        "website": "",
+        "twitter": "",
+        "github": ""
+      },
+      {
+        "name": "Ari Khoudary",
+        "affiliation": "Department of Cognitive Sciences, University of California, Irvine",
+        "email": "makhouda@uci.edu",
+        "website": "",
+        "twitter": "",
+        "github": ""
       }
     ];
 
+    function renderAuthors(authors) {
     const section = document.getElementById('authors');
     authors.forEach(a => {
       const card = document.createElement('div');
@@ -108,16 +125,20 @@
       }
       if (a.github) {
         const l = document.createElement('a');
-        l.href = `https://github.com/${a.github.replace('@','')}`;
+        // Support both full URLs and bare handles/usernames
+        l.href = a.github.startsWith('http') ? a.github : `https://github.com/${a.github.replace('@', '')}`;
         l.target = '_blank';
         l.rel = 'noopener noreferrer';
-        l.textContent = a.github.startsWith('@') ? a.github : `@${a.github}`;
+        l.textContent = 'GitHub';
         links.appendChild(l);
       }
 
       if (links.children.length > 0) card.appendChild(links);
       section.appendChild(card);
     });
+    }
+
+    renderAuthors(authors);
   </script>
 
 </body>

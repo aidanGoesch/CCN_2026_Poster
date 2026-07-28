@@ -1,24 +1,40 @@
 [
   {
     "name": "Aidan Goeschel",
-    "affiliation": "University of California, Irvine",
+    "affiliation": "Department of Computer Science, University of California, Irvine",
     "email": "agoesche@uci.edu",
     "website": "",
     "twitter": "",
-    "github": ""
+    "github": "https://github.com/aidangoesch"
   },
   {
-    "name": "Author Two",
-    "affiliation": "University Name",
-    "email": "author2@example.com",
+    "name": "Rohin Palsule",
+    "affiliation": "Department of Cognitive Sciences, University of California, Irvine",
+    "email": "rapalsul@uci.edu",
+    "website": "",
+    "twitter": "",
+    "github": "https://github.com/rohinPalsule"
+  },
+  {
+    "name": "Janice Chen",
+    "affiliation": "Department of Psychological & Brain Sciences, Johns Hopkins University",
+    "email": "janice@jhu.edu",
     "website": "",
     "twitter": "",
     "github": ""
   },
   {
-    "name": "Author Three",
-    "affiliation": "University Name",
-    "email": "author3@example.com",
+    "name": "Aaron Bornstein",
+    "affiliation": "Department of Cognitive Sciences, University of California, Irvine",
+    "email": "bornstea@uci.edu",
+    "website": "",
+    "twitter": "",
+    "github": ""
+  },
+  {
+    "name": "Ari Khoudary",
+    "affiliation": "Department of Cognitive Sciences, University of California, Irvine",
+    "email": "makhouda@uci.edu",
     "website": "",
     "twitter": "",
     "github": ""
