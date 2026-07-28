@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Aidan Goeschel",
+    "affiliation": "University of California, Irvine",
+    "email": "agoesche@uci.edu",
+    "website": "",
+    "twitter": "",
+    "github": ""
+  },
+  {
+    "name": "Author Two",
+    "affiliation": "University Name",
+    "email": "author2@example.com",
+    "website": "",
+    "twitter": "",
+    "github": ""
+  },
+  {
+    "name": "Author Three",
+    "affiliation": "University Name",
+    "email": "author3@example.com",
+    "website": "",
+    "twitter": "",
+    "github": ""
+  }
+]

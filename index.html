@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quantifying information gain in narrative stimuli using open-source large language models</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main>
+
+    <header>
+      <p class="conference">Computational Cognitive Neuroscience 2026 &mdash; New York, NY</p>
+      <h1>Quantifying information gain in narrative stimuli using open-source large language models</h1>
+    </header>
+
+    <section class="authors" id="authors">
+      <!-- Populated by script -->
+    </section>
+
+    <hr />
+
+    <section class="poster-section">
+      <h2>Poster</h2>
+      <img class="poster-preview" src="poster.pdf.png" alt="Poster preview" />
+      <div class="poster-actions">
+        <a class="download-link" href="poster.pdf" target="_blank" rel="noopener">View PDF</a>
+        <a class="download-link" href="https://github.com/aidangoesch/Sequentiality" target="_blank" rel="noopener">GitHub</a>
+        <a class="download-link" href="https://drive.google.com/file/d/1BwhDyp5lQKigePMSd5AfG8daT4yTQOfE/view?usp=drivesdk" target="_blank" rel="noopener">Preprint</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>CCN 2026</p>
+  </footer>
+
+  <script>
+    // Edit authors here — or keep in sync with authors.json if using a server
+    const authors = [
+      {
+        name: "Aidan Goeschel",
+        affiliation: "University of California, Irvine",
+        email: "agoesche@uci.edu",
+        website: "",
+        twitter: "",
+        github: ""
+      },
+      {
+        name: "Author Two",
+        affiliation: "University Name",
+        email: "author2@example.com",
+        website: "",
+        twitter: "",
+        github: ""
+      },
+      {
+        name: "Author Three",
+        affiliation: "University Name",
+        email: "author3@example.com",
+        website: "",
+        twitter: "",
+        github: ""
+      }
+    ];
+
+    const section = document.getElementById('authors');
+    authors.forEach(a => {
+      const card = document.createElement('div');
+      card.className = 'author-card';
+
+      const name = document.createElement('p');
+      name.className = 'author-name';
+      name.textContent = a.name;
+      card.appendChild(name);
+
+      const affil = document.createElement('p');
+      affil.className = 'author-affil';
+      affil.textContent = a.affiliation;
+      card.appendChild(affil);
+
+      const links = document.createElement('div');
+      links.className = 'author-links';
+
+      if (a.email) {
+        const l = document.createElement('a');
+        l.href = `mailto:${a.email}`;
+        l.textContent = a.email;
+        links.appendChild(l);
+      }
+      if (a.website) {
+        const l = document.createElement('a');
+        l.href = a.website;
+        l.target = '_blank';
+        l.rel = 'noopener noreferrer';
+        l.textContent = 'website';
+        links.appendChild(l);
+      }
+      if (a.twitter) {
+        const l = document.createElement('a');
+        l.href = `https://twitter.com/${a.twitter.replace('@','')}`;
+        l.target = '_blank';
+        l.rel = 'noopener noreferrer';
+        l.textContent = a.twitter.startsWith('@') ? a.twitter : `@${a.twitter}`;
+        links.appendChild(l);
+      }
+      if (a.github) {
+        const l = document.createElement('a');
+        l.href = `https://github.com/${a.github.replace('@','')}`;
+        l.target = '_blank';
+        l.rel = 'noopener noreferrer';
+        l.textContent = a.github.startsWith('@') ? a.github : `@${a.github}`;
+        links.appendChild(l);
+      }
+
+      if (links.children.length > 0) card.appendChild(links);
+      section.appendChild(card);
+    });
+  </script>
+
+</body>
+</html>
